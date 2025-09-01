@@ -4,7 +4,7 @@ public class Usuario {
     private String id;
     private String nombre;
     private String apellido;
-    ArrayList<Telefono> telefonos=new ArrayList<>();
+    ArrayList<DirectorioTel> dic=new ArrayList<>();
 
     public Usuario() {
     }
@@ -39,8 +39,12 @@ public class Usuario {
         this.apellido = apellido;
     }
 
-    public ArrayList<Telefono> getTelefonos() {
-        return telefonos;
+    public ArrayList<DirectorioTel> getDic() {
+        return dic;
+    }
+
+    public void setDic(ArrayList<DirectorioTel> dic) {
+        this.dic = dic;
     }
 
     @Override

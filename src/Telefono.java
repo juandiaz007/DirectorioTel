@@ -1,15 +1,18 @@
+import java.util.ArrayList;
+
 public class Telefono {
      private String numero;
-     private Usuario usuario;
-
+     private ArrayList<DirectorioTel> dic=new ArrayList<>();
     public Telefono() {
     }
-    public Telefono(String numero, Usuario usuario) {
+    public Telefono(String numero) {
         this.numero = numero;
-        this.usuario = usuario;
-        this.usuario.getTelefonos().add(this);
     }
     public String getNumero() {
         return numero;
+    }
+
+    public ArrayList<DirectorioTel> getDic() {
+        return dic;
     }
 }
